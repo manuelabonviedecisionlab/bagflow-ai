@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit config and cache
+.streamlit/runtime/
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Data files (keep CSV template or generated if small, but let's ignore large temporary files)
+# data/raw/*.csv
+# data/processed/*.csv
+# data/bagflow_dataset.csv  # Keep this since it's generated for demonstration/datathon purposes!

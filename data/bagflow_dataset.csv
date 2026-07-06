@@ -1,0 +1,361 @@
+year,month,airport_name,airport_code,passengers,operations,cargo_kg,passengers_per_operation,season,baggage_ratio,baggage_estimated,international_ratio,weather_disruption_score,baggage_mishandled_rate,baggage_mishandled_estimated,baggage_claims_estimated,average_delivery_time_min,saturation_score,risk_score,risk_level,recommended_action
+2023,1,Adolfo Suárez Madrid-Barajas,MAD,3554834,23038,55249856,154.3,Invierno,1.056,3753904,0.666,45.5,11.28,42344,31339,32.8,38.2,55.5,Medio,Refuerzo preventivo en franjas punta
+2023,1,Josep Tarradellas Barcelona-El Prat,BCN,3298021,21626,13477289,152.5,Invierno,1.063,3505796,0.681,50.6,11.39,39931,28315,34.4,45.9,60.2,Medio,Refuerzo preventivo en franjas punta
+2023,1,Palma de Mallorca,PMI,493524,3391,872268,145.5,Invierno,1.112,548798,0.817,58.0,9.31,5109,3784,28.8,12.0,45.8,Medio,Refuerzo preventivo en franjas punta
+2023,1,Málaga-Costa del Sol,AGP,799339,5173,233569,154.5,Invierno,1.09,871279,0.778,63.9,10.71,9331,6807,31.6,29.4,60.8,Medio,Refuerzo preventivo en franjas punta
+2023,1,Alicante-Elche Miguel Hernández,ALC,526974,3515,105857,149.9,Invierno,1.148,604966,0.841,46.5,11.45,6926,5360,33.6,31.0,59.7,Medio,Refuerzo preventivo en franjas punta
+2023,1,Gran Canaria,LPA,1498144,10602,1549674,141.3,Invierno,1.143,1712378,0.533,8.9,11.86,20308,14379,37.1,87.6,67.5,Medio,Refuerzo preventivo en franjas punta
+2023,1,Tenerife Sur,TFS,1287774,9126,965692,141.1,Invierno,1.252,1612293,0.876,25.1,14.06,22668,17162,38.5,79.3,79.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,1,Valencia,VLC,576952,3773,1352550,152.9,Invierno,1.043,601760,0.65,50.9,11.43,6878,5115,34.2,41.5,60.3,Medio,Refuerzo preventivo en franjas punta
+2023,1,Ibiza,IBZ,121206,804,115737,150.7,Invierno,1.139,138053,0.764,57.3,9.52,1314,896,27.7,10.1,44.6,Medio,Refuerzo preventivo en franjas punta
+2023,1,Sevilla,SVQ,461206,3187,550942,144.7,Invierno,0.999,460744,0.484,54.4,10.53,4851,3336,32.6,48.7,56.8,Medio,Refuerzo preventivo en franjas punta
+2023,2,Adolfo Suárez Madrid-Barajas,MAD,3904878,25673,54208743,152.1,Invierno,1.113,4346129,0.682,46.5,11.75,51067,38848,35.8,50.8,63.3,Medio,Refuerzo preventivo en franjas punta
+2023,2,Josep Tarradellas Barcelona-El Prat,BCN,3148253,21954,14091528,143.4,Invierno,1.131,3560674,0.719,40.2,10.97,39060,27428,32.1,43.7,58.6,Medio,Refuerzo preventivo en franjas punta
+2023,2,Palma de Mallorca,PMI,643283,4442,883307,144.8,Invierno,1.123,722406,0.812,74.0,10.75,7765,5666,31.7,19.1,55.5,Medio,Refuerzo preventivo en franjas punta
+2023,2,Málaga-Costa del Sol,AGP,810635,5436,220117,149.1,Invierno,1.099,890887,0.763,71.8,10.88,9692,7064,34.7,27.8,57.6,Medio,Refuerzo preventivo en franjas punta
+2023,2,Alicante-Elche Miguel Hernández,ALC,610328,4031,104228,151.4,Invierno,1.138,694553,0.854,62.1,11.82,8209,5656,35.0,31.9,61.8,Medio,Refuerzo preventivo en franjas punta
+2023,2,Gran Canaria,LPA,1425855,10141,1679994,140.6,Invierno,1.131,1612642,0.571,10.1,11.37,18335,13734,36.0,81.7,69.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,2,Tenerife Sur,TFS,1233602,8501,811971,145.1,Invierno,1.31,1616018,0.885,7.6,12.98,20975,15373,37.3,77.2,71.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,2,Valencia,VLC,648786,4226,1355138,153.5,Invierno,1.065,690957,0.65,65.4,13.04,9010,6829,36.7,52.6,68.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,2,Ibiza,IBZ,148789,969,112341,153.5,Invierno,1.074,159799,0.731,63.2,8.98,1434,1053,29.1,7.2,46.3,Medio,Refuerzo preventivo en franjas punta
+2023,2,Sevilla,SVQ,493020,3271,521097,150.7,Invierno,1.027,506331,0.45,62.7,11.68,5913,4356,33.1,52.8,63.0,Medio,Refuerzo preventivo en franjas punta
+2023,3,Adolfo Suárez Madrid-Barajas,MAD,4218567,28369,47286811,148.7,Primavera/Otoño,1.11,4682609,0.654,38.9,11.46,53662,39585,34.3,53.6,61.2,Medio,Refuerzo preventivo en franjas punta
+2023,3,Josep Tarradellas Barcelona-El Prat,BCN,3864086,25898,10586899,149.2,Primavera/Otoño,1.072,4142300,0.709,48.2,13.04,54015,38729,34.9,58.0,73.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,3,Palma de Mallorca,PMI,1250951,7842,786761,159.5,Primavera/Otoño,1.121,1402316,0.821,31.6,10.08,14135,9851,31.4,31.7,56.0,Medio,Refuerzo preventivo en franjas punta
+2023,3,Málaga-Costa del Sol,AGP,1299993,8463,165498,153.6,Primavera/Otoño,1.168,1518391,0.797,24.2,11.78,17886,13487,34.1,48.9,63.4,Medio,Refuerzo preventivo en franjas punta
+2023,3,Alicante-Elche Miguel Hernández,ALC,887354,5939,95568,149.4,Primavera/Otoño,1.18,1047077,0.859,47.4,12.08,12648,9610,35.6,44.5,67.0,Medio,Refuerzo preventivo en franjas punta
+2023,3,Gran Canaria,LPA,1420819,8969,1306258,158.4,Primavera/Otoño,1.011,1436448,0.553,10.8,11.34,16289,11960,34.5,75.3,65.2,Medio,Refuerzo preventivo en franjas punta
+2023,3,Tenerife Sur,TFS,1143660,7854,766454,145.6,Primavera/Otoño,1.118,1278611,0.852,10.2,11.98,15317,11369,35.6,71.3,66.5,Medio,Refuerzo preventivo en franjas punta
+2023,3,Valencia,VLC,722257,4717,1109684,153.1,Primavera/Otoño,1.124,811816,0.674,35.5,11.79,9571,6767,33.8,52.4,60.7,Medio,Refuerzo preventivo en franjas punta
+2023,3,Ibiza,IBZ,300048,1882,96047,159.4,Primavera/Otoño,1.113,333953,0.772,25.2,8.76,2925,2149,29.0,21.1,45.6,Medio,Refuerzo preventivo en franjas punta
+2023,3,Sevilla,SVQ,603910,3791,471410,159.3,Primavera/Otoño,1.021,616592,0.463,32.6,10.41,6418,4850,31.5,57.9,55.8,Medio,Refuerzo preventivo en franjas punta
+2023,4,Adolfo Suárez Madrid-Barajas,MAD,4673722,32099,46271179,145.6,Primavera/Otoño,1.083,5061640,0.672,22.9,11.02,55779,38895,33.4,56.0,60.1,Medio,Refuerzo preventivo en franjas punta
+2023,4,Josep Tarradellas Barcelona-El Prat,BCN,4333630,28049,10636011,154.5,Primavera/Otoño,1.102,4775660,0.692,35.1,12.42,59313,41299,34.8,63.6,69.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,4,Palma de Mallorca,PMI,2267309,14741,783393,153.8,Primavera/Otoño,1.123,2546188,0.805,39.3,12.01,30579,23672,34.8,50.6,68.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,4,Málaga-Costa del Sol,AGP,1680464,11362,164497,147.9,Primavera/Otoño,1.08,1814901,0.766,22.8,11.41,20708,14741,37.0,64.8,63.3,Medio,Refuerzo preventivo en franjas punta
+2023,4,Alicante-Elche Miguel Hernández,ALC,1175849,7881,83126,149.2,Primavera/Otoño,1.159,1362808,0.852,46.3,13.65,18602,13174,37.0,61.1,76.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,4,Gran Canaria,LPA,1244550,7783,1326406,159.9,Primavera/Otoño,1.065,1325445,0.552,8.4,11.79,15626,11296,35.5,74.3,66.5,Medio,Refuerzo preventivo en franjas punta
+2023,4,Tenerife Sur,TFS,1008328,6361,720756,158.5,Primavera/Otoño,1.144,1153527,0.88,14.0,11.1,12804,9865,34.1,59.4,62.8,Medio,Refuerzo preventivo en franjas punta
+2023,4,Valencia,VLC,852725,5352,1095862,159.3,Primavera/Otoño,1.08,920943,0.668,28.8,11.99,11042,8339,36.1,62.2,67.8,Medio,Refuerzo preventivo en franjas punta
+2023,4,Ibiza,IBZ,570676,3744,82036,152.4,Primavera/Otoño,1.112,634591,0.763,46.6,11.05,7012,4868,35.1,45.2,62.6,Medio,Refuerzo preventivo en franjas punta
+2023,4,Sevilla,SVQ,780091,5332,468087,146.3,Primavera/Otoño,1.028,801933,0.434,41.2,11.3,9061,7055,35.9,73.8,66.0,Medio,Refuerzo preventivo en franjas punta
+2023,5,Adolfo Suárez Madrid-Barajas,MAD,5346155,33581,47399049,159.2,Primavera/Otoño,1.076,5752462,0.675,22.5,11.91,68511,49493,36.8,66.9,64.4,Medio,Refuerzo preventivo en franjas punta
+2023,5,Josep Tarradellas Barcelona-El Prat,BCN,4532654,31216,11626665,145.2,Primavera/Otoño,1.055,4781949,0.673,23.5,12.06,57670,42579,36.6,64.3,65.5,Medio,Refuerzo preventivo en franjas punta
+2023,5,Palma de Mallorca,PMI,3013999,19075,680197,158.0,Primavera/Otoño,1.101,3318412,0.828,49.1,13.94,46258,33896,39.8,63.2,74.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,5,Málaga-Costa del Sol,AGP,1965528,12323,180831,159.5,Primavera/Otoño,1.145,2250529,0.798,33.6,13.52,30427,23432,37.6,75.0,75.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,5,Alicante-Elche Miguel Hernández,ALC,1442156,9104,89201,158.4,Primavera/Otoño,1.129,1628194,0.847,25.6,12.82,20873,15411,36.9,71.7,76.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,5,Gran Canaria,LPA,1025027,6591,1359746,155.5,Primavera/Otoño,1.067,1093703,0.549,11.8,10.6,11593,8836,32.7,54.3,56.9,Medio,Refuerzo preventivo en franjas punta
+2023,5,Tenerife Sur,TFS,859640,5681,782312,151.3,Primavera/Otoño,1.122,964516,0.882,5.3,11.4,10995,8562,31.9,50.3,60.7,Medio,Refuerzo preventivo en franjas punta
+2023,5,Valencia,VLC,853708,5352,1153897,159.5,Primavera/Otoño,1.085,926273,0.68,32.4,11.17,10346,7929,36.4,61.8,67.6,Medio,Refuerzo preventivo en franjas punta
+2023,5,Ibiza,IBZ,808241,5272,94841,153.3,Primavera/Otoño,1.153,931901,0.787,27.4,11.84,11033,8555,37.0,65.6,66.8,Medio,Refuerzo preventivo en franjas punta
+2023,5,Sevilla,SVQ,793392,5141,437234,154.3,Primavera/Otoño,1.017,806879,0.437,35.6,12.37,9981,7637,37.5,82.1,71.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Adolfo Suárez Madrid-Barajas,MAD,5877336,35384,40037891,166.1,Verano,1.193,7011661,0.692,22.4,13.63,95568,66289,35.3,72.6,72.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Josep Tarradellas Barcelona-El Prat,BCN,5000563,30142,11553691,165.9,Verano,1.192,5960671,0.784,20.3,14.22,84760,62909,38.4,72.1,78.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Palma de Mallorca,PMI,3916711,22522,718864,173.9,Verano,1.222,4786220,0.845,29.6,15.88,76005,56497,40.6,88.1,85.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Málaga-Costa del Sol,AGP,2209827,13649,167468,161.9,Verano,1.231,2720297,0.828,13.6,15.6,42436,30867,39.3,81.3,79.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Alicante-Elche Miguel Hernández,ALC,1570150,9776,84040,160.6,Verano,1.215,1907732,0.887,11.8,14.63,27910,19554,37.5,74.7,77.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Gran Canaria,LPA,937516,5837,1430840,160.6,Verano,1.116,1046267,0.628,13.7,11.65,12189,8626,33.6,56.9,62.0,Medio,Refuerzo preventivo en franjas punta
+2023,6,Tenerife Sur,TFS,774761,4750,701347,163.1,Verano,1.261,976973,0.919,8.7,13.11,12808,8756,32.1,46.1,65.3,Medio,Refuerzo preventivo en franjas punta
+2023,6,Valencia,VLC,981307,5851,1086936,167.7,Verano,1.169,1147147,0.696,20.7,13.56,15555,11164,34.9,71.0,71.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Ibiza,IBZ,985711,5977,83155,164.9,Verano,1.233,1215381,0.843,23.6,15.58,18935,13040,40.2,83.5,84.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,6,Sevilla,SVQ,566060,3399,416482,166.5,Verano,1.096,620401,0.507,22.9,11.98,7432,5786,32.8,57.3,59.5,Medio,Refuerzo preventivo en franjas punta
+2023,7,Adolfo Suárez Madrid-Barajas,MAD,5761069,35496,41005074,162.3,Verano,1.15,6625229,0.7,15.7,14.03,92951,63952,35.1,65.9,70.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Josep Tarradellas Barcelona-El Prat,BCN,5503248,34033,11460982,161.7,Verano,1.235,6796511,0.788,26.3,14.24,96782,72283,39.4,73.8,77.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Palma de Mallorca,PMI,4794087,29196,758806,164.2,Verano,1.21,5800845,0.841,18.5,16.11,93451,64619,43.0,100.0,89.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Málaga-Costa del Sol,AGP,2570715,15839,179321,162.3,Verano,1.192,3064292,0.852,16.7,15.29,46853,36498,40.7,92.7,87.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Alicante-Elche Miguel Hernández,ALC,1755835,10316,94684,170.2,Verano,1.245,2186014,0.906,18.2,16.53,36134,27572,42.1,86.3,85.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Gran Canaria,LPA,1000067,5744,1263932,174.1,Verano,1.157,1157077,0.594,10.7,11.7,13537,10281,31.8,59.7,58.6,Medio,Refuerzo preventivo en franjas punta
+2023,7,Tenerife Sur,TFS,821462,4770,743788,172.2,Verano,1.241,1019434,0.921,13.8,13.58,13843,10021,33.2,48.2,66.5,Medio,Refuerzo preventivo en franjas punta
+2023,7,Valencia,VLC,980137,5725,1080587,171.2,Verano,1.208,1184005,0.704,17.7,14.7,17404,12921,35.6,73.9,78.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Ibiza,IBZ,1205197,7304,83506,165.0,Verano,1.233,1486007,0.838,20.7,17.06,25351,17623,42.2,100.0,91.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,7,Sevilla,SVQ,499392,3111,456290,160.5,Verano,1.148,573302,0.536,16.8,11.19,6415,4905,30.4,53.2,56.5,Medio,Refuerzo preventivo en franjas punta
+2023,8,Adolfo Suárez Madrid-Barajas,MAD,6326658,39005,40860732,162.2,Verano,1.204,7617296,0.733,22.8,14.73,112202,79122,37.6,77.9,76.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Josep Tarradellas Barcelona-El Prat,BCN,5595583,33149,11467992,168.8,Verano,1.231,6888162,0.758,13.1,14.43,99396,73666,36.1,78.3,79.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Palma de Mallorca,PMI,5111737,30336,748317,168.5,Verano,1.256,6420341,0.885,13.1,16.68,107091,77363,43.3,100.0,94.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Málaga-Costa del Sol,AGP,2747137,16469,166076,166.8,Verano,1.265,3475128,0.879,12.5,17.05,59250,43364,42.7,100.0,92.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Alicante-Elche Miguel Hernández,ALC,1777185,10770,95451,165.0,Verano,1.221,2169942,0.87,18.0,16.55,35912,25663,40.4,89.2,89.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Gran Canaria,LPA,1030054,6303,1337158,163.4,Verano,1.113,1146450,0.598,10.0,12.75,14617,10469,32.4,57.1,63.1,Medio,Refuerzo preventivo en franjas punta
+2023,8,Tenerife Sur,TFS,856178,5036,673637,170.0,Verano,1.234,1056523,0.948,9.1,13.73,14506,10592,33.6,47.2,63.8,Medio,Refuerzo preventivo en franjas punta
+2023,8,Valencia,VLC,1049595,6435,1165979,163.1,Verano,1.151,1208083,0.702,10.7,14.18,17130,11760,37.8,78.4,74.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Ibiza,IBZ,1227987,7370,88213,166.6,Verano,1.191,1462532,0.824,13.6,16.97,24819,17803,41.4,100.0,92.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,8,Sevilla,SVQ,502372,3131,419053,160.4,Verano,1.129,567177,0.533,10.5,10.71,6074,4538,28.5,47.5,50.6,Medio,Refuerzo preventivo en franjas punta
+2023,9,Adolfo Suárez Madrid-Barajas,MAD,5685553,34945,44519726,162.7,Verano,1.144,6504272,0.704,27.3,14.76,96003,73252,36.5,70.4,77.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Josep Tarradellas Barcelona-El Prat,BCN,4687507,28512,12627425,164.4,Verano,1.153,5404695,0.731,26.2,13.04,70477,52033,34.9,60.2,70.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Palma de Mallorca,PMI,4044437,24496,685356,165.1,Verano,1.236,4998924,0.853,28.0,16.27,81332,59795,41.9,92.2,88.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Málaga-Costa del Sol,AGP,2309108,13464,167044,171.5,Verano,1.234,2849439,0.872,46.8,16.95,48297,32950,42.6,89.6,94.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Alicante-Elche Miguel Hernández,ALC,1580822,9645,83508,163.9,Verano,1.291,2040841,0.92,35.8,15.51,31653,21582,41.6,75.8,82.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Gran Canaria,LPA,1100859,6708,1364628,164.1,Verano,1.177,1295711,0.629,7.1,11.52,14926,11493,33.3,57.0,59.8,Medio,Refuerzo preventivo en franjas punta
+2023,9,Tenerife Sur,TFS,959549,5644,673253,170.0,Verano,1.254,1203274,0.945,8.8,12.93,15558,10838,35.9,57.8,65.5,Medio,Refuerzo preventivo en franjas punta
+2023,9,Valencia,VLC,929489,5678,1056087,163.7,Verano,1.166,1083784,0.707,41.6,14.69,15920,11583,38.0,67.7,79.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Ibiza,IBZ,1002792,6144,81561,163.2,Verano,1.22,1223406,0.806,21.5,15.38,18815,13423,40.1,82.0,80.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,9,Sevilla,SVQ,653503,3823,449594,170.9,Verano,1.111,726041,0.531,27.4,13.76,9990,7487,34.4,68.5,71.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,10,Adolfo Suárez Madrid-Barajas,MAD,4969930,33947,46805589,146.4,Primavera/Otoño,1.109,5511652,0.638,33.4,11.43,62998,48338,35.0,56.5,64.8,Medio,Refuerzo preventivo en franjas punta
+2023,10,Josep Tarradellas Barcelona-El Prat,BCN,4480023,28828,12517117,155.4,Primavera/Otoño,1.089,4878745,0.685,26.6,12.74,62155,42510,36.6,66.9,72.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,10,Palma de Mallorca,PMI,2439504,15892,779830,153.5,Primavera/Otoño,1.136,2771276,0.772,28.9,12.72,35250,27298,35.4,59.1,70.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,10,Málaga-Costa del Sol,AGP,1846502,12326,191840,149.8,Primavera/Otoño,1.124,2075468,0.762,26.9,11.61,24096,18063,35.9,65.4,68.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,10,Alicante-Elche Miguel Hernández,ALC,1205234,8050,90710,149.7,Primavera/Otoño,1.135,1367940,0.857,38.8,13.28,18166,12776,36.5,64.1,76.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,10,Gran Canaria,LPA,1204440,7618,1357813,158.1,Primavera/Otoño,1.079,1299590,0.586,15.0,11.51,14958,10772,34.1,66.3,63.8,Medio,Refuerzo preventivo en franjas punta
+2023,10,Tenerife Sur,TFS,1141104,7140,758631,159.8,Primavera/Otoño,1.143,1304281,0.855,12.4,11.53,15038,10759,35.5,65.9,65.4,Medio,Refuerzo preventivo en franjas punta
+2023,10,Valencia,VLC,817623,5615,975860,145.6,Primavera/Otoño,1.085,887120,0.689,31.5,11.53,10228,7926,36.6,63.1,63.5,Medio,Refuerzo preventivo en franjas punta
+2023,10,Ibiza,IBZ,624807,3949,98005,158.2,Primavera/Otoño,1.124,702283,0.758,25.0,11.1,7795,6035,35.0,56.0,63.1,Medio,Refuerzo preventivo en franjas punta
+2023,10,Sevilla,SVQ,780989,5259,420887,148.5,Primavera/Otoño,0.98,765369,0.443,43.4,11.58,8862,6884,38.2,76.6,71.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,11,Adolfo Suárez Madrid-Barajas,MAD,4130795,27986,42303531,147.6,Primavera/Otoño,1.102,4552136,0.675,24.6,10.47,47660,33475,33.3,52.7,59.0,Medio,Refuerzo preventivo en franjas punta
+2023,11,Josep Tarradellas Barcelona-El Prat,BCN,3471581,23712,12583258,146.4,Primavera/Otoño,1.06,3679875,0.686,46.7,12.42,45704,34778,35.5,52.6,67.1,Medio,Refuerzo preventivo en franjas punta
+2023,11,Palma de Mallorca,PMI,939524,6217,701667,151.1,Primavera/Otoño,1.143,1073875,0.786,34.9,8.87,9525,7127,27.2,16.9,47.2,Medio,Refuerzo preventivo en franjas punta
+2023,11,Málaga-Costa del Sol,AGP,1019504,6698,183326,152.2,Primavera/Otoño,1.121,1142863,0.809,40.3,10.8,12342,9476,34.0,38.9,59.7,Medio,Refuerzo preventivo en franjas punta
+2023,11,Alicante-Elche Miguel Hernández,ALC,745241,4716,93750,158.0,Primavera/Otoño,1.167,869696,0.86,40.4,11.78,10245,7129,34.6,38.4,64.1,Medio,Refuerzo preventivo en franjas punta
+2023,11,Gran Canaria,LPA,1315036,8354,1249794,157.4,Primavera/Otoño,1.062,1396568,0.55,6.6,11.87,16577,12113,33.6,77.2,64.7,Medio,Refuerzo preventivo en franjas punta
+2023,11,Tenerife Sur,TFS,1214031,7601,738981,159.7,Primavera/Otoño,1.157,1404633,0.846,10.4,12.09,16982,12840,37.8,75.6,73.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,11,Valencia,VLC,645626,4178,1173318,154.5,Primavera/Otoño,1.108,715353,0.636,40.6,10.45,7475,5612,31.3,44.1,57.7,Medio,Refuerzo preventivo en franjas punta
+2023,11,Ibiza,IBZ,241224,1563,81823,154.3,Primavera/Otoño,1.162,280302,0.782,49.1,9.65,2704,2043,29.1,22.2,48.1,Medio,Refuerzo preventivo en franjas punta
+2023,11,Sevilla,SVQ,574681,3773,474336,152.3,Primavera/Otoño,1.011,581002,0.471,28.2,10.7,6216,4507,32.5,62.4,61.7,Medio,Refuerzo preventivo en franjas punta
+2023,12,Adolfo Suárez Madrid-Barajas,MAD,4305811,30047,48389943,143.3,Invierno,1.097,4723474,0.671,49.6,11.58,54697,39558,37.1,56.2,65.6,Medio,Refuerzo preventivo en franjas punta
+2023,12,Josep Tarradellas Barcelona-El Prat,BCN,3747199,25665,13654255,146.0,Invierno,1.098,4114424,0.729,71.3,12.32,50689,34626,37.2,49.2,68.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,12,Palma de Mallorca,PMI,725505,4932,962402,147.1,Invierno,1.153,836507,0.781,67.2,11.28,9435,7133,31.8,19.0,54.4,Medio,Refuerzo preventivo en franjas punta
+2023,12,Málaga-Costa del Sol,AGP,891291,5795,225132,153.8,Invierno,1.131,1008050,0.808,44.1,10.98,11068,8002,30.8,29.7,56.5,Medio,Refuerzo preventivo en franjas punta
+2023,12,Alicante-Elche Miguel Hernández,ALC,631237,4245,104917,148.7,Invierno,1.135,716453,0.858,55.9,10.48,7508,5400,32.5,26.7,57.4,Medio,Refuerzo preventivo en franjas punta
+2023,12,Gran Canaria,LPA,1418811,9433,1768840,150.4,Invierno,1.135,1610350,0.577,9.8,12.37,19920,13829,35.6,77.2,68.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,12,Tenerife Sur,TFS,1285510,8662,793719,148.4,Invierno,1.269,1631312,0.85,5.9,11.66,19021,13689,35.6,72.5,68.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,12,Valencia,VLC,717338,4719,1240839,152.0,Invierno,1.042,747466,0.64,62.3,11.74,8775,6788,35.1,55.9,68.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2023,12,Ibiza,IBZ,178658,1166,114709,153.1,Invierno,1.109,198131,0.778,68.5,10.8,2139,1571,30.9,10.4,52.3,Medio,Refuerzo preventivo en franjas punta
+2023,12,Sevilla,SVQ,560432,3789,575474,147.9,Invierno,0.967,541937,0.435,48.6,11.38,6167,4328,34.5,52.6,59.7,Medio,Refuerzo preventivo en franjas punta
+2024,1,Adolfo Suárez Madrid-Barajas,MAD,3624984,23880,56654992,151.8,Invierno,1.085,3933107,0.66,65.2,12.43,48888,38009,34.6,40.8,63.2,Medio,Refuerzo preventivo en franjas punta
+2024,1,Josep Tarradellas Barcelona-El Prat,BCN,3335042,23636,13475972,141.1,Invierno,1.087,3625190,0.685,70.4,12.87,46656,33711,35.7,48.4,69.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,1,Palma de Mallorca,PMI,549720,3909,982381,140.6,Invierno,1.127,619534,0.805,65.4,10.89,6746,5194,30.0,12.2,52.0,Medio,Refuerzo preventivo en franjas punta
+2024,1,Málaga-Costa del Sol,AGP,802947,5224,215559,153.7,Invierno,1.139,914556,0.797,65.7,11.61,10617,8184,31.8,26.4,58.5,Medio,Refuerzo preventivo en franjas punta
+2024,1,Alicante-Elche Miguel Hernández,ALC,588073,4121,122508,142.7,Invierno,1.124,660994,0.84,70.5,11.85,7832,5607,34.3,28.9,60.9,Medio,Refuerzo preventivo en franjas punta
+2024,1,Gran Canaria,LPA,1478716,9570,1632991,154.5,Invierno,1.155,1707916,0.569,12.7,12.35,21092,14840,36.4,87.9,70.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,1,Tenerife Sur,TFS,1302570,8977,975398,145.1,Invierno,1.249,1626909,0.856,11.2,12.2,19848,13569,38.3,74.8,72.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,1,Valencia,VLC,622416,4076,1456724,152.7,Invierno,1.112,692126,0.665,47.2,10.71,7412,5082,33.2,42.8,61.4,Medio,Refuerzo preventivo en franjas punta
+2024,1,Ibiza,IBZ,125003,881,113306,141.8,Invierno,1.11,138753,0.786,57.8,8.88,1232,959,29.7,5.6,41.6,Bajo,Operativa estándar
+2024,1,Sevilla,SVQ,494579,3306,614089,149.6,Invierno,1.011,500019,0.457,57.1,10.54,5270,3599,33.1,51.1,60.9,Medio,Refuerzo preventivo en franjas punta
+2024,2,Adolfo Suárez Madrid-Barajas,MAD,3777668,25167,60072762,150.1,Invierno,1.086,4102547,0.636,55.5,11.2,45948,34427,35.7,49.0,65.7,Medio,Refuerzo preventivo en franjas punta
+2024,2,Josep Tarradellas Barcelona-El Prat,BCN,3469473,23521,15222524,147.5,Invierno,1.108,3844176,0.722,41.1,12.06,46360,34661,34.0,52.3,66.4,Medio,Refuerzo preventivo en franjas punta
+2024,2,Palma de Mallorca,PMI,633840,4231,843190,149.8,Invierno,1.173,743494,0.809,41.7,9.69,7204,5526,30.5,19.0,49.7,Medio,Refuerzo preventivo en franjas punta
+2024,2,Málaga-Costa del Sol,AGP,905078,5907,224413,153.2,Invierno,1.136,1028168,0.78,68.3,12.48,12831,9283,35.6,36.6,63.7,Medio,Refuerzo preventivo en franjas punta
+2024,2,Alicante-Elche Miguel Hernández,ALC,626776,4473,110386,140.1,Invierno,1.133,710137,0.832,64.3,11.55,8202,5772,33.3,30.2,59.9,Medio,Refuerzo preventivo en franjas punta
+2024,2,Gran Canaria,LPA,1465541,9829,1773730,149.1,Invierno,1.166,1708820,0.567,28.8,12.65,21616,14754,37.5,82.6,72.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,2,Tenerife Sur,TFS,1317731,8861,921350,148.7,Invierno,1.294,1705143,0.866,13.1,12.7,21655,15149,38.0,83.6,76.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,2,Valencia,VLC,674790,4695,1490046,143.7,Invierno,1.107,746992,0.634,52.3,11.38,8500,5998,33.3,46.6,61.0,Medio,Refuerzo preventivo en franjas punta
+2024,2,Ibiza,IBZ,165013,1114,110082,148.1,Invierno,1.136,187454,0.767,49.5,8.91,1670,1165,29.3,12.6,43.7,Medio,Refuerzo preventivo en franjas punta
+2024,2,Sevilla,SVQ,528606,3510,527026,150.6,Invierno,0.993,524905,0.464,73.7,12.41,6514,4787,34.0,52.7,68.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,3,Adolfo Suárez Madrid-Barajas,MAD,4695606,30490,47796103,154.0,Primavera/Otoño,1.067,5010211,0.683,26.4,11.21,56164,42908,35.5,57.5,61.5,Medio,Refuerzo preventivo en franjas punta
+2024,3,Josep Tarradellas Barcelona-El Prat,BCN,3827758,24427,11619967,156.7,Primavera/Otoño,1.096,4195222,0.719,40.0,11.66,48916,35472,34.4,49.0,61.1,Medio,Refuerzo preventivo en franjas punta
+2024,3,Palma de Mallorca,PMI,1341439,8495,706378,157.9,Primavera/Otoño,1.083,1452778,0.776,39.3,10.53,15297,10756,31.0,31.3,55.4,Medio,Refuerzo preventivo en franjas punta
+2024,3,Málaga-Costa del Sol,AGP,1325571,8295,173588,159.8,Primavera/Otoño,1.123,1488616,0.802,32.8,12.06,17952,13986,33.7,51.9,62.9,Medio,Refuerzo preventivo en franjas punta
+2024,3,Alicante-Elche Miguel Hernández,ALC,956998,6226,89372,153.7,Primavera/Otoño,1.102,1054611,0.815,46.8,11.59,12222,8587,34.3,44.8,61.3,Medio,Refuerzo preventivo en franjas punta
+2024,3,Gran Canaria,LPA,1437935,9848,1488340,146.0,Primavera/Otoño,1.044,1501204,0.544,13.8,12.02,18044,12855,36.1,82.4,70.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,3,Tenerife Sur,TFS,1309668,8454,757453,154.9,Primavera/Otoño,1.153,1510047,0.874,5.6,13.63,20581,14355,38.7,79.2,74.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,3,Valencia,VLC,751482,5129,1112051,146.5,Primavera/Otoño,1.074,807091,0.675,39.9,12.67,10225,7192,35.3,59.3,66.5,Medio,Refuerzo preventivo en franjas punta
+2024,3,Ibiza,IBZ,343733,2163,94347,158.9,Primavera/Otoño,1.125,386699,0.781,38.7,10.35,4002,2772,31.0,24.0,53.5,Medio,Refuerzo preventivo en franjas punta
+2024,3,Sevilla,SVQ,655605,4505,449572,145.5,Primavera/Otoño,0.995,652326,0.446,22.6,11.09,7234,5140,33.9,69.9,62.0,Medio,Refuerzo preventivo en franjas punta
+2024,4,Adolfo Suárez Madrid-Barajas,MAD,5143061,33680,48696488,152.7,Primavera/Otoño,1.12,5760228,0.66,45.5,12.79,73673,50954,36.8,58.8,68.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,4,Josep Tarradellas Barcelona-El Prat,BCN,4623761,29264,12912500,158.0,Primavera/Otoño,1.085,5016780,0.717,22.4,11.22,56288,42187,34.8,63.1,67.1,Medio,Refuerzo preventivo en franjas punta
+2024,4,Palma de Mallorca,PMI,2510093,15957,693766,157.3,Primavera/Otoño,1.172,2941828,0.822,34.6,12.73,37449,26120,36.1,57.5,68.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,4,Málaga-Costa del Sol,AGP,1620204,10765,171032,150.5,Primavera/Otoño,1.088,1762781,0.762,48.9,13.62,24009,17364,36.9,61.3,74.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,4,Alicante-Elche Miguel Hernández,ALC,1178428,8038,96236,146.6,Primavera/Otoño,1.148,1352835,0.823,39.5,11.66,15774,11957,36.0,55.4,64.2,Medio,Refuerzo preventivo en franjas punta
+2024,4,Gran Canaria,LPA,1317945,9033,1458765,145.9,Primavera/Otoño,1.035,1364073,0.589,6.4,10.71,14609,10081,34.7,70.3,58.5,Medio,Refuerzo preventivo en franjas punta
+2024,4,Tenerife Sur,TFS,1093028,6831,795820,160.0,Primavera/Otoño,1.138,1243865,0.867,11.2,12.04,14976,10379,37.3,65.9,67.5,Medio,Refuerzo preventivo en franjas punta
+2024,4,Valencia,VLC,822724,5466,1103910,150.5,Primavera/Otoño,1.107,910755,0.68,43.1,11.83,10774,7844,34.0,56.8,64.7,Medio,Refuerzo preventivo en franjas punta
+2024,4,Ibiza,IBZ,634906,4316,94261,147.1,Primavera/Otoño,1.071,679984,0.743,27.2,12.08,8214,6373,34.7,56.7,62.9,Medio,Refuerzo preventivo en franjas punta
+2024,4,Sevilla,SVQ,849052,5593,500231,151.8,Primavera/Otoño,1.002,850750,0.436,24.5,12.35,10506,7644,36.3,83.2,69.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,5,Adolfo Suárez Madrid-Barajas,MAD,5369496,34244,48451116,156.8,Primavera/Otoño,1.113,5976249,0.687,29.5,12.01,71774,50634,37.2,66.3,65.2,Medio,Refuerzo preventivo en franjas punta
+2024,5,Josep Tarradellas Barcelona-El Prat,BCN,4906968,32303,12501893,151.9,Primavera/Otoño,1.13,5544873,0.71,39.1,12.1,67092,49100,36.6,69.1,72.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,5,Palma de Mallorca,PMI,3207114,20664,680160,155.2,Primavera/Otoño,1.139,3652902,0.775,22.2,11.55,42191,32725,37.3,67.9,66.7,Medio,Refuerzo preventivo en franjas punta
+2024,5,Málaga-Costa del Sol,AGP,1991831,13261,197483,150.2,Primavera/Otoño,1.105,2200973,0.8,25.2,13.01,28634,21659,36.8,70.7,70.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,5,Alicante-Elche Miguel Hernández,ALC,1375233,8622,89770,159.5,Primavera/Otoño,1.16,1595270,0.856,31.5,12.31,19637,14560,38.5,65.8,72.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,5,Gran Canaria,LPA,1019680,7003,1535551,145.6,Primavera/Otoño,1.036,1056388,0.578,14.8,10.61,11208,8459,33.5,58.4,58.8,Medio,Refuerzo preventivo en franjas punta
+2024,5,Tenerife Sur,TFS,851123,5670,812909,150.1,Primavera/Otoño,1.135,966024,0.843,9.3,11.08,10703,8287,32.2,50.5,57.1,Medio,Refuerzo preventivo en franjas punta
+2024,5,Valencia,VLC,871375,5504,1155954,158.3,Primavera/Otoño,1.102,960255,0.647,45.8,13.43,12896,9094,38.3,68.8,74.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,5,Ibiza,IBZ,828187,5312,98775,155.9,Primavera/Otoño,1.093,905208,0.769,36.4,13.9,12582,8610,37.5,72.6,74.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,5,Sevilla,SVQ,829531,5273,441184,157.3,Primavera/Otoño,1.038,861053,0.46,42.0,12.93,11133,8136,37.7,83.4,75.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Adolfo Suárez Madrid-Barajas,MAD,6001824,34672,46152659,173.1,Verano,1.16,6962115,0.736,19.2,13.37,93083,70058,37.3,67.1,68.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Josep Tarradellas Barcelona-El Prat,BCN,5103467,29671,11447741,172.0,Verano,1.216,6205815,0.763,22.3,13.82,85764,65041,36.6,67.5,70.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Palma de Mallorca,PMI,4332600,26994,785601,160.5,Verano,1.261,5463408,0.842,17.4,15.63,85393,60676,42.9,95.8,90.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Málaga-Costa del Sol,AGP,2355368,14129,195514,166.7,Verano,1.243,2927722,0.873,17.8,16.08,47077,32027,41.0,87.5,85.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Alicante-Elche Miguel Hernández,ALC,1734366,10745,95251,161.4,Verano,1.256,2178363,0.899,11.3,15.72,34243,25205,40.6,87.5,86.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Gran Canaria,LPA,985981,6012,1495273,164.0,Verano,1.113,1097396,0.62,5.6,12.24,13432,10084,32.3,53.8,59.7,Medio,Refuerzo preventivo en franjas punta
+2024,6,Tenerife Sur,TFS,827024,5098,723070,162.2,Verano,1.218,1007315,0.916,7.2,13.33,13427,10470,34.8,50.6,66.7,Medio,Refuerzo preventivo en franjas punta
+2024,6,Valencia,VLC,974028,5746,1187368,169.5,Verano,1.167,1136690,0.697,26.8,14.36,16322,12058,36.1,71.9,74.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Ibiza,IBZ,1038131,6472,84692,160.4,Verano,1.206,1251985,0.84,20.4,16.1,20156,14228,39.5,82.9,87.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,6,Sevilla,SVQ,594247,3650,496327,162.8,Verano,1.11,659614,0.517,12.7,12.06,7954,5803,31.2,55.2,60.5,Medio,Refuerzo preventivo en franjas punta
+2024,7,Adolfo Suárez Madrid-Barajas,MAD,6405680,39443,45918439,162.4,Verano,1.194,7648381,0.698,23.1,14.07,107612,73790,37.8,81.4,76.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Josep Tarradellas Barcelona-El Prat,BCN,5321850,30655,11558495,173.6,Verano,1.212,6450082,0.746,19.0,13.78,88882,64773,36.2,76.5,72.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Palma de Mallorca,PMI,5151602,31780,753655,162.1,Verano,1.217,6269499,0.855,28.0,17.23,108023,83862,43.7,100.0,97.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Málaga-Costa del Sol,AGP,2533258,15233,178220,166.3,Verano,1.271,3219770,0.864,15.1,15.76,50743,37373,41.8,96.5,91.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Alicante-Elche Miguel Hernández,ALC,1892316,11454,86375,165.2,Verano,1.216,2301056,0.879,15.0,16.52,38013,27838,41.2,98.1,93.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Gran Canaria,LPA,1039251,6454,1462360,161.0,Verano,1.115,1158764,0.623,9.6,11.73,13592,10527,33.6,58.3,61.5,Medio,Refuerzo preventivo en franjas punta
+2024,7,Tenerife Sur,TFS,880666,5298,771409,166.2,Verano,1.218,1072651,0.923,10.1,13.41,14384,9855,35.6,55.9,66.7,Medio,Refuerzo preventivo en franjas punta
+2024,7,Valencia,VLC,1014896,6245,1085059,162.5,Verano,1.189,1206711,0.735,14.1,15.07,18185,13948,37.0,79.9,78.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Ibiza,IBZ,1297622,7561,84748,171.6,Verano,1.205,1563634,0.794,28.2,16.7,26112,18031,43.5,100.0,94.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,7,Sevilla,SVQ,500937,2919,511475,171.6,Verano,1.108,555038,0.502,15.7,11.72,6505,4836,32.0,53.0,57.1,Medio,Refuerzo preventivo en franjas punta
+2024,8,Adolfo Suárez Madrid-Barajas,MAD,6654992,39613,41854518,168.0,Verano,1.21,8052540,0.732,16.3,15.43,124250,87930,40.0,83.4,79.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Josep Tarradellas Barcelona-El Prat,BCN,5424435,33319,13126813,162.8,Verano,1.171,6352013,0.769,18.8,13.89,88229,67781,38.7,76.3,75.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Palma de Mallorca,PMI,5334047,32074,821300,166.3,Verano,1.245,6640888,0.87,13.3,16.33,108445,75501,41.0,100.0,91.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Málaga-Costa del Sol,AGP,2747908,16088,201811,170.8,Verano,1.237,3399162,0.825,13.7,16.77,57003,41844,42.7,100.0,90.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Alicante-Elche Miguel Hernández,ALC,1928822,11194,92837,172.3,Verano,1.241,2393668,0.891,26.6,16.19,38753,29111,43.7,94.8,88.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Gran Canaria,LPA,1048400,6467,1361301,162.1,Verano,1.166,1222434,0.617,11.5,12.21,14925,11404,32.9,60.2,65.4,Medio,Refuerzo preventivo en franjas punta
+2024,8,Tenerife Sur,TFS,948555,5858,775184,161.9,Verano,1.263,1198024,0.91,5.7,13.65,16353,11491,34.9,53.7,66.1,Medio,Refuerzo preventivo en franjas punta
+2024,8,Valencia,VLC,1080176,6339,1126042,170.4,Verano,1.155,1247603,0.708,10.7,14.4,17965,13901,38.2,79.1,77.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Ibiza,IBZ,1310748,7710,89112,170.0,Verano,1.239,1624016,0.844,21.2,16.56,26893,19525,44.0,100.0,92.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,8,Sevilla,SVQ,520973,2982,431563,174.7,Verano,1.074,559525,0.515,24.8,11.9,6658,5098,31.9,56.3,63.4,Medio,Refuerzo preventivo en franjas punta
+2024,9,Adolfo Suárez Madrid-Barajas,MAD,5886594,34204,40596999,172.1,Verano,1.21,7122778,0.748,29.1,14.35,102211,78423,36.8,73.9,78.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Josep Tarradellas Barcelona-El Prat,BCN,5043643,31249,11539872,161.4,Verano,1.183,5966629,0.731,29.0,14.08,84010,59646,38.0,70.8,72.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Palma de Mallorca,PMI,4241052,24543,773930,172.8,Verano,1.264,5360689,0.866,25.6,15.89,85181,64691,40.4,91.2,89.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Málaga-Costa del Sol,AGP,2412271,13959,188002,172.8,Verano,1.245,3003277,0.824,38.0,15.64,46971,36212,42.1,86.6,89.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Alicante-Elche Miguel Hernández,ALC,1683885,9987,93926,168.6,Verano,1.229,2069494,0.896,33.0,16.6,34353,26426,41.7,86.9,90.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Gran Canaria,LPA,1151119,6815,1460899,168.9,Verano,1.142,1314577,0.604,6.0,12.39,16287,12137,34.4,63.6,63.8,Medio,Refuerzo preventivo en franjas punta
+2024,9,Tenerife Sur,TFS,1012067,6038,768883,167.6,Verano,1.223,1237757,0.894,8.6,12.87,15929,11054,34.5,60.4,70.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Valencia,VLC,940663,5625,1054931,167.2,Verano,1.167,1097753,0.727,26.2,13.48,14797,10073,36.2,70.7,70.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Ibiza,IBZ,979249,5931,99264,165.1,Verano,1.219,1193704,0.824,28.8,15.6,18621,12824,40.9,84.4,82.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,9,Sevilla,SVQ,698813,4169,503027,167.6,Verano,1.128,788261,0.52,49.8,13.61,10728,7718,36.1,66.2,71.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,10,Adolfo Suárez Madrid-Barajas,MAD,5455253,35036,45897593,155.7,Primavera/Otoño,1.103,6017144,0.649,48.7,12.08,72687,54052,36.4,68.7,69.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,10,Josep Tarradellas Barcelona-El Prat,BCN,4384380,28451,12622085,154.1,Primavera/Otoño,1.078,4726361,0.677,33.7,11.15,52698,38042,35.9,59.4,61.3,Medio,Refuerzo preventivo en franjas punta
+2024,10,Palma de Mallorca,PMI,2510773,16705,814952,150.3,Primavera/Otoño,1.148,2882367,0.81,30.9,11.32,32628,24262,36.9,57.4,65.9,Medio,Refuerzo preventivo en franjas punta
+2024,10,Málaga-Costa del Sol,AGP,1925773,12352,172993,155.9,Primavera/Otoño,1.1,2118350,0.814,36.0,12.32,26098,18848,37.5,68.6,72.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,10,Alicante-Elche Miguel Hernández,ALC,1320516,9063,86542,145.7,Primavera/Otoño,1.133,1496144,0.844,41.9,13.95,20871,15637,38.5,67.5,78.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,10,Gran Canaria,LPA,1286049,8596,1485147,149.6,Primavera/Otoño,1.069,1374786,0.557,13.2,12.21,16786,12137,34.9,75.9,67.9,Medio,Refuerzo preventivo en franjas punta
+2024,10,Tenerife Sur,TFS,1129262,7332,779588,154.0,Primavera/Otoño,1.145,1293004,0.871,6.7,11.51,14882,11444,35.6,67.1,64.3,Medio,Refuerzo preventivo en franjas punta
+2024,10,Valencia,VLC,832143,5379,1153953,154.7,Primavera/Otoño,1.043,867925,0.65,32.3,11.94,10363,7674,34.6,60.5,63.9,Medio,Refuerzo preventivo en franjas punta
+2024,10,Ibiza,IBZ,687176,4526,97124,151.8,Primavera/Otoño,1.107,760703,0.738,20.8,12.04,9158,6579,32.7,56.3,61.2,Medio,Refuerzo preventivo en franjas punta
+2024,10,Sevilla,SVQ,802113,5441,423385,147.4,Primavera/Otoño,1.013,812540,0.475,28.7,11.77,9563,7416,36.9,84.2,72.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,11,Adolfo Suárez Madrid-Barajas,MAD,4135579,26274,49277148,157.4,Primavera/Otoño,1.113,4602899,0.647,31.7,10.52,48422,35548,31.7,48.5,58.1,Medio,Refuerzo preventivo en franjas punta
+2024,11,Josep Tarradellas Barcelona-El Prat,BCN,3596697,22996,12979970,156.4,Primavera/Otoño,1.078,3877239,0.696,27.8,10.01,38811,27720,31.9,46.7,58.8,Medio,Refuerzo preventivo en franjas punta
+2024,11,Palma de Mallorca,PMI,1025081,6824,760850,150.2,Primavera/Otoño,1.118,1146040,0.778,38.8,9.71,11128,8672,31.0,23.0,50.6,Medio,Refuerzo preventivo en franjas punta
+2024,11,Málaga-Costa del Sol,AGP,1068159,6922,176017,154.3,Primavera/Otoño,1.088,1162156,0.784,34.3,10.5,12202,9473,33.9,40.5,58.7,Medio,Refuerzo preventivo en franjas punta
+2024,11,Alicante-Elche Miguel Hernández,ALC,751299,4755,86685,158.0,Primavera/Otoño,1.12,841454,0.857,43.8,11.88,9996,7740,32.1,35.3,61.3,Medio,Refuerzo preventivo en franjas punta
+2024,11,Gran Canaria,LPA,1504231,9876,1506084,152.3,Primavera/Otoño,1.038,1561391,0.565,7.9,12.19,19033,13678,36.2,81.6,68.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,11,Tenerife Sur,TFS,1257644,7959,820795,158.0,Primavera/Otoño,1.175,1477731,0.854,12.6,13.61,20111,14078,36.8,76.2,77.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,11,Valencia,VLC,678088,4299,1211503,157.7,Primavera/Otoño,1.103,747931,0.634,33.4,11.16,8346,6448,31.8,51.0,60.1,Medio,Refuerzo preventivo en franjas punta
+2024,11,Ibiza,IBZ,259583,1666,97204,155.8,Primavera/Otoño,1.092,283464,0.738,30.8,9.1,2579,1808,30.5,24.3,44.0,Medio,Refuerzo preventivo en franjas punta
+2024,11,Sevilla,SVQ,638687,4115,498744,155.2,Primavera/Otoño,0.968,618249,0.448,42.1,11.99,7412,5146,36.0,67.2,68.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,12,Adolfo Suárez Madrid-Barajas,MAD,4462606,29456,58711047,151.5,Invierno,1.051,4690198,0.667,57.1,11.79,55297,39853,33.8,49.3,64.4,Medio,Refuerzo preventivo en franjas punta
+2024,12,Josep Tarradellas Barcelona-El Prat,BCN,3694313,24288,16203603,152.1,Invierno,1.122,4145019,0.674,58.3,11.32,46921,34255,36.1,49.1,65.6,Medio,Refuerzo preventivo en franjas punta
+2024,12,Palma de Mallorca,PMI,695256,4927,897421,141.1,Invierno,1.104,767562,0.788,49.8,10.73,8235,5933,31.3,18.7,51.6,Medio,Refuerzo preventivo en franjas punta
+2024,12,Málaga-Costa del Sol,AGP,970108,6765,235228,143.4,Invierno,1.145,1110773,0.819,52.5,11.04,12262,9427,34.0,37.9,60.7,Medio,Refuerzo preventivo en franjas punta
+2024,12,Alicante-Elche Miguel Hernández,ALC,692293,4633,104602,149.4,Invierno,1.127,780214,0.851,65.0,12.76,9955,7319,35.3,37.8,65.5,Medio,Refuerzo preventivo en franjas punta
+2024,12,Gran Canaria,LPA,1548453,10745,1714865,144.1,Invierno,1.132,1752848,0.547,11.3,12.09,21191,14410,37.7,89.6,68.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,12,Tenerife Sur,TFS,1281069,8506,835154,150.6,Invierno,1.238,1585963,0.88,7.5,12.07,19142,13706,36.9,75.0,72.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2024,12,Valencia,VLC,718494,4733,1480392,151.8,Invierno,1.112,798965,0.656,53.2,11.72,9363,7010,36.3,58.5,66.9,Medio,Refuerzo preventivo en franjas punta
+2024,12,Ibiza,IBZ,184415,1224,103059,150.6,Invierno,1.126,207651,0.74,63.3,10.86,2255,1747,31.5,19.7,53.4,Medio,Refuerzo preventivo en franjas punta
+2024,12,Sevilla,SVQ,551924,3638,588490,151.7,Invierno,0.99,546404,0.433,73.5,11.84,6469,4695,34.6,55.2,65.7,Medio,Refuerzo preventivo en franjas punta
+2025,1,Adolfo Suárez Madrid-Barajas,MAD,3801852,27001,59519300,140.8,Invierno,1.105,4201046,0.655,69.8,12.18,51168,37210,36.0,42.7,64.0,Medio,Refuerzo preventivo en franjas punta
+2025,1,Josep Tarradellas Barcelona-El Prat,BCN,3430431,23007,14674581,149.1,Invierno,1.099,3770043,0.678,65.9,12.32,46446,33418,35.9,45.7,65.0,Medio,Refuerzo preventivo en franjas punta
+2025,1,Palma de Mallorca,PMI,560323,3883,916701,144.3,Invierno,1.089,610191,0.773,58.1,10.26,6260,4265,28.7,10.3,48.6,Medio,Refuerzo preventivo en franjas punta
+2025,1,Málaga-Costa del Sol,AGP,779204,5491,231334,141.9,Invierno,1.119,871929,0.79,58.6,10.43,9094,6605,34.2,30.2,57.4,Medio,Refuerzo preventivo en franjas punta
+2025,1,Alicante-Elche Miguel Hernández,ALC,588058,4063,124149,144.7,Invierno,1.151,676854,0.856,74.2,11.05,7479,5661,34.8,25.7,58.3,Medio,Refuerzo preventivo en franjas punta
+2025,1,Gran Canaria,LPA,1502068,10706,1692517,140.3,Invierno,1.173,1761925,0.576,8.5,11.38,20050,14930,37.3,79.5,68.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,1,Tenerife Sur,TFS,1273780,8298,994931,153.5,Invierno,1.274,1622795,0.877,9.0,12.12,19668,13859,37.1,72.1,71.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,1,Valencia,VLC,640318,4544,1541716,140.9,Invierno,1.113,712673,0.687,74.7,13.41,9556,6570,36.1,48.5,70.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,1,Ibiza,IBZ,130719,919,120581,142.1,Invierno,1.128,147451,0.777,45.1,9.68,1427,1025,29.2,13.8,46.0,Medio,Refuerzo preventivo en franjas punta
+2025,1,Sevilla,SVQ,479313,3116,563842,153.8,Invierno,1.042,499444,0.458,64.8,10.34,5164,3515,33.3,43.6,57.4,Medio,Refuerzo preventivo en franjas punta
+2025,2,Adolfo Suárez Madrid-Barajas,MAD,3859567,24997,56831131,154.4,Invierno,1.076,4152894,0.645,63.8,11.24,46678,35507,34.0,42.1,62.4,Medio,Refuerzo preventivo en franjas punta
+2025,2,Josep Tarradellas Barcelona-El Prat,BCN,3481769,24746,14278127,140.7,Invierno,1.071,3728974,0.697,41.7,12.39,46201,35081,35.6,51.6,64.2,Medio,Refuerzo preventivo en franjas punta
+2025,2,Palma de Mallorca,PMI,689480,4821,1026613,143.0,Invierno,1.157,797728,0.83,74.3,10.66,8503,6153,32.2,16.2,53.4,Medio,Refuerzo preventivo en franjas punta
+2025,2,Málaga-Costa del Sol,AGP,920627,5951,220810,154.7,Invierno,1.165,1072530,0.808,73.0,12.53,13438,10451,36.5,39.1,66.1,Medio,Refuerzo preventivo en franjas punta
+2025,2,Alicante-Elche Miguel Hernández,ALC,640516,4247,111752,150.8,Invierno,1.16,742998,0.848,45.7,11.57,8596,6274,31.3,32.7,57.0,Medio,Refuerzo preventivo en franjas punta
+2025,2,Gran Canaria,LPA,1552521,10087,1669695,153.9,Invierno,1.147,1780741,0.568,28.2,12.51,22277,16103,37.8,89.6,75.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,2,Tenerife Sur,TFS,1391846,9815,901842,141.8,Invierno,1.302,1812183,0.854,14.9,13.46,24391,17543,40.7,86.1,81.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,2,Valencia,VLC,697787,4692,1372039,148.7,Invierno,1.067,744538,0.677,59.7,12.45,9269,6525,34.8,50.9,70.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,2,Ibiza,IBZ,158218,1071,111128,147.6,Invierno,1.069,169135,0.732,46.1,9.15,1547,1198,29.1,16.6,46.2,Medio,Refuerzo preventivo en franjas punta
+2025,2,Sevilla,SVQ,546834,3699,618957,147.8,Invierno,0.995,544099,0.447,71.3,12.83,6980,5039,37.0,59.1,70.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,3,Adolfo Suárez Madrid-Barajas,MAD,4621262,31203,47066481,148.1,Primavera/Otoño,1.061,4903158,0.641,45.7,10.9,53444,36710,35.9,52.5,62.1,Medio,Refuerzo preventivo en franjas punta
+2025,3,Josep Tarradellas Barcelona-El Prat,BCN,4007960,25495,13359840,157.2,Primavera/Otoño,1.107,4436811,0.69,43.1,11.46,50845,39028,35.7,57.0,64.1,Medio,Refuerzo preventivo en franjas punta
+2025,3,Palma de Mallorca,PMI,1338119,9190,713061,145.6,Primavera/Otoño,1.096,1466578,0.816,32.5,9.58,14049,10920,30.2,30.3,50.5,Medio,Refuerzo preventivo en franjas punta
+2025,3,Málaga-Costa del Sol,AGP,1337502,9006,173396,148.5,Primavera/Otoño,1.169,1563539,0.804,26.7,11.9,18606,14230,34.1,51.8,62.8,Medio,Refuerzo preventivo en franjas punta
+2025,3,Alicante-Elche Miguel Hernández,ALC,946175,6076,102401,155.7,Primavera/Otoño,1.127,1066339,0.821,47.1,13.08,13947,10535,35.5,50.4,70.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,3,Gran Canaria,LPA,1500375,10262,1457355,146.2,Primavera/Otoño,1.024,1536384,0.573,12.8,12.98,19942,13645,36.5,85.2,73.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,3,Tenerife Sur,TFS,1257878,8078,810307,155.7,Primavera/Otoño,1.144,1439012,0.836,10.1,13.25,19066,14542,37.9,74.2,74.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,3,Valencia,VLC,767450,4832,1200574,158.8,Primavera/Otoño,1.115,855706,0.674,28.2,11.12,9515,6798,34.4,60.6,66.2,Medio,Refuerzo preventivo en franjas punta
+2025,3,Ibiza,IBZ,349067,2244,100673,155.5,Primavera/Otoño,1.153,402474,0.764,34.9,9.41,3787,2872,30.9,27.4,49.1,Medio,Refuerzo preventivo en franjas punta
+2025,3,Sevilla,SVQ,629353,3993,434449,157.6,Primavera/Otoño,1.053,662708,0.472,33.1,11.2,7422,5653,33.7,60.3,64.0,Medio,Refuerzo preventivo en franjas punta
+2025,4,Adolfo Suárez Madrid-Barajas,MAD,5003851,32790,48243563,152.6,Primavera/Otoño,1.063,5319093,0.682,44.0,12.11,64414,44649,37.3,60.6,66.3,Medio,Refuerzo preventivo en franjas punta
+2025,4,Josep Tarradellas Barcelona-El Prat,BCN,4496689,30098,13448946,149.4,Primavera/Otoño,1.122,5045285,0.71,27.5,12.05,60795,46403,36.9,63.5,64.2,Medio,Refuerzo preventivo en franjas punta
+2025,4,Palma de Mallorca,PMI,2590915,17770,777928,145.8,Primavera/Otoño,1.11,2875915,0.787,30.6,11.86,34108,25692,35.6,59.5,64.3,Medio,Refuerzo preventivo en franjas punta
+2025,4,Málaga-Costa del Sol,AGP,1777085,11902,190010,149.3,Primavera/Otoño,1.117,1985003,0.801,21.7,12.96,25725,19143,36.8,65.4,71.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,4,Alicante-Elche Miguel Hernández,ALC,1183083,7819,101133,151.3,Primavera/Otoño,1.118,1322686,0.816,28.3,12.87,17022,11689,35.8,58.5,67.2,Medio,Refuerzo preventivo en franjas punta
+2025,4,Gran Canaria,LPA,1352837,9221,1416650,146.7,Primavera/Otoño,1.067,1443477,0.574,9.2,11.21,16181,11430,34.2,74.6,64.0,Medio,Refuerzo preventivo en franjas punta
+2025,4,Tenerife Sur,TFS,1097494,7350,794552,149.3,Primavera/Otoño,1.169,1282970,0.888,5.8,12.46,15985,11345,33.9,61.6,67.5,Medio,Refuerzo preventivo en franjas punta
+2025,4,Valencia,VLC,883916,5713,1101841,154.7,Primavera/Otoño,1.108,979378,0.631,27.5,12.24,11987,8882,35.3,68.1,66.7,Medio,Refuerzo preventivo en franjas punta
+2025,4,Ibiza,IBZ,642868,4068,104904,158.0,Primavera/Otoño,1.08,694297,0.736,48.3,12.91,8963,6276,36.3,55.0,71.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,4,Sevilla,SVQ,885033,5857,434832,151.1,Primavera/Otoño,0.993,878837,0.465,33.5,12.99,11416,8721,38.5,93.1,78.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Adolfo Suárez Madrid-Barajas,MAD,5811470,39668,41678516,146.5,Primavera/Otoño,1.047,6084609,0.656,42.5,12.92,78613,55490,38.1,73.9,75.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Josep Tarradellas Barcelona-El Prat,BCN,4615238,30008,12802659,153.8,Primavera/Otoño,1.077,4970611,0.708,41.4,11.75,58404,44839,36.8,59.8,64.2,Medio,Refuerzo preventivo en franjas punta
+2025,5,Palma de Mallorca,PMI,3212674,21677,735085,148.2,Primavera/Otoño,1.09,3501814,0.785,33.8,13.48,47204,35274,37.5,74.6,79.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Málaga-Costa del Sol,AGP,2162657,13766,205041,157.1,Primavera/Otoño,1.139,2463266,0.816,26.0,14.06,34633,26106,39.9,82.3,77.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Alicante-Elche Miguel Hernández,ALC,1457568,9178,97926,158.8,Primavera/Otoño,1.126,1641221,0.842,31.1,13.88,22780,17284,39.3,76.8,79.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Gran Canaria,LPA,1019607,6552,1423584,155.6,Primavera/Otoño,1.057,1077724,0.557,14.4,10.51,11326,8032,31.3,53.0,52.5,Medio,Refuerzo preventivo en franjas punta
+2025,5,Tenerife Sur,TFS,891405,5845,702015,152.5,Primavera/Otoño,1.185,1056314,0.859,6.1,11.09,11714,8732,33.2,56.1,59.1,Medio,Refuerzo preventivo en franjas punta
+2025,5,Valencia,VLC,893090,6112,1082946,146.1,Primavera/Otoño,1.115,995795,0.67,44.4,12.18,12128,8597,37.1,68.8,69.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Ibiza,IBZ,825136,5393,93543,153.0,Primavera/Otoño,1.139,939829,0.751,43.7,13.58,12762,9894,37.2,65.6,73.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,5,Sevilla,SVQ,835070,5248,517739,159.1,Primavera/Otoño,0.994,830059,0.436,36.6,11.98,9944,7615,38.2,83.5,73.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Adolfo Suárez Madrid-Barajas,MAD,6277908,36670,45662014,171.2,Verano,1.157,7263539,0.727,23.5,14.57,105829,74393,35.9,72.1,74.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Josep Tarradellas Barcelona-El Prat,BCN,5038830,29501,13100885,170.8,Verano,1.169,5890392,0.761,11.7,12.91,76044,58484,34.3,65.0,67.3,Medio,Refuerzo preventivo en franjas punta
+2025,6,Palma de Mallorca,PMI,4172754,25552,773362,163.3,Verano,1.213,5061550,0.866,11.2,15.42,78049,54786,42.3,92.8,86.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Málaga-Costa del Sol,AGP,2469617,14859,189862,166.2,Verano,1.244,3072203,0.852,24.0,16.05,49308,35560,42.3,89.3,88.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Alicante-Elche Miguel Hernández,ALC,1739034,10754,98334,161.7,Verano,1.224,2128577,0.877,12.9,15.22,32396,23298,41.7,88.9,82.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Gran Canaria,LPA,985168,5924,1305286,166.3,Verano,1.119,1102402,0.638,9.7,12.38,13647,10219,31.5,56.0,58.6,Medio,Refuerzo preventivo en franjas punta
+2025,6,Tenerife Sur,TFS,875126,5209,822189,168.0,Verano,1.286,1125412,0.939,9.9,13.64,15350,11130,33.0,50.8,69.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Valencia,VLC,1048721,6279,1057535,167.0,Verano,1.204,1262660,0.713,28.0,13.93,17588,13502,37.6,75.7,76.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Ibiza,IBZ,1136884,7061,99156,161.0,Verano,1.198,1361987,0.794,26.1,16.88,22990,16918,40.9,92.4,88.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,6,Sevilla,SVQ,582338,3516,439967,165.6,Verano,1.106,644065,0.512,24.5,12.8,8244,5612,32.2,59.8,65.3,Medio,Refuerzo preventivo en franjas punta
+2025,7,Adolfo Suárez Madrid-Barajas,MAD,6409721,40035,49038992,160.1,Verano,1.191,7633977,0.736,11.3,14.47,110463,83752,38.2,79.6,78.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Josep Tarradellas Barcelona-El Prat,BCN,5627616,34716,12947544,162.1,Verano,1.218,6854436,0.767,13.4,14.86,101856,76901,38.3,74.9,78.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Palma de Mallorca,PMI,5142683,30286,830356,169.8,Verano,1.243,6392354,0.865,13.1,16.76,107135,75754,41.5,100.0,90.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Málaga-Costa del Sol,AGP,2657968,16286,189705,163.2,Verano,1.236,3285248,0.874,13.8,16.48,54140,38887,42.7,95.4,90.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Alicante-Elche Miguel Hernández,ALC,1983056,12084,100004,164.1,Verano,1.275,2528396,0.886,22.7,16.34,41313,28881,43.5,97.4,89.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Gran Canaria,LPA,1055893,6438,1491292,164.0,Verano,1.176,1241730,0.639,12.6,11.66,14478,10856,32.2,56.3,59.9,Medio,Refuerzo preventivo en franjas punta
+2025,7,Tenerife Sur,TFS,866858,5288,698548,163.9,Verano,1.24,1074903,0.943,10.6,13.25,14242,10144,34.6,47.4,67.8,Medio,Refuerzo preventivo en franjas punta
+2025,7,Valencia,VLC,1051306,6059,1270271,173.5,Verano,1.217,1279439,0.74,15.0,13.81,17669,12182,39.3,79.6,74.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Ibiza,IBZ,1304901,7582,103195,172.1,Verano,1.207,1575015,0.85,10.8,15.67,24680,16837,41.7,100.0,90.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,7,Sevilla,SVQ,525077,3188,496363,164.7,Verano,1.068,560782,0.504,25.3,12.46,6987,4778,33.0,53.7,62.0,Medio,Refuerzo preventivo en franjas punta
+2025,8,Adolfo Suárez Madrid-Barajas,MAD,6615756,39054,49593112,169.4,Verano,1.19,7872749,0.725,29.8,15.1,118878,89246,39.0,82.0,80.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Josep Tarradellas Barcelona-El Prat,BCN,5808032,33398,13593479,173.9,Verano,1.195,6940598,0.751,14.2,15.7,108967,81175,39.8,85.4,83.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Palma de Mallorca,PMI,5291842,32909,763430,160.8,Verano,1.249,6609510,0.87,17.5,16.08,106280,77588,43.4,100.0,92.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Málaga-Costa del Sol,AGP,2861358,17436,179357,164.1,Verano,1.238,3542361,0.858,13.6,16.33,57846,43198,43.4,100.0,88.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Alicante-Elche Miguel Hernández,ALC,1894500,11033,98412,171.7,Verano,1.276,2417382,0.912,26.1,17.16,41482,30234,43.4,99.3,93.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Gran Canaria,LPA,1115490,6793,1566215,164.2,Verano,1.156,1289506,0.625,8.5,11.48,14803,10692,31.2,58.3,60.4,Medio,Refuerzo preventivo en franjas punta
+2025,8,Tenerife Sur,TFS,999687,5771,794905,173.2,Verano,1.275,1274600,0.903,13.9,13.98,17818,12626,35.9,56.9,73.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Valencia,VLC,1044185,6018,1183942,173.5,Verano,1.189,1241535,0.748,26.9,14.35,17816,12234,39.2,73.9,78.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Ibiza,IBZ,1356960,7794,88309,174.1,Verano,1.18,1601212,0.813,14.2,16.18,25907,18312,40.8,100.0,87.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,8,Sevilla,SVQ,523355,2997,506469,174.6,Verano,1.117,584587,0.548,15.6,11.68,6827,4846,31.1,55.3,56.9,Medio,Refuerzo preventivo en franjas punta
+2025,9,Adolfo Suárez Madrid-Barajas,MAD,5762557,34861,47832541,165.3,Verano,1.15,6626940,0.694,44.3,14.24,94367,72329,36.2,65.6,73.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Josep Tarradellas Barcelona-El Prat,BCN,5160109,31368,12677761,164.5,Verano,1.173,6052807,0.778,37.4,14.43,87342,64842,37.8,71.5,78.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Palma de Mallorca,PMI,4019188,24081,740579,166.9,Verano,1.202,4831063,0.879,32.6,16.92,81741,60278,42.8,90.0,93.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Málaga-Costa del Sol,AGP,2450350,14877,194064,164.7,Verano,1.274,3121745,0.87,46.7,16.64,51945,37864,44.2,90.6,93.3,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Alicante-Elche Miguel Hernández,ALC,1666392,9654,93630,172.6,Verano,1.245,2074658,0.922,29.8,16.56,34356,23794,40.2,82.9,91.4,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Gran Canaria,LPA,1131040,6712,1467413,168.5,Verano,1.158,1309744,0.619,7.3,12.36,16188,12078,32.3,64.1,64.1,Medio,Refuerzo preventivo en franjas punta
+2025,9,Tenerife Sur,TFS,984507,5995,727058,164.2,Verano,1.271,1251308,0.901,7.9,14.55,18206,13420,34.6,63.3,72.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Valencia,VLC,1013708,6125,1060151,165.5,Verano,1.211,1227600,0.723,43.9,15.38,18880,13254,37.9,72.8,83.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Ibiza,IBZ,1022350,6237,86682,163.9,Verano,1.248,1275892,0.842,38.8,15.81,20171,14640,41.3,86.1,85.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,9,Sevilla,SVQ,729262,4195,437207,173.8,Verano,1.084,790520,0.507,27.1,13.7,10830,7869,37.1,77.0,70.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,10,Adolfo Suárez Madrid-Barajas,MAD,5385932,35574,47119919,151.4,Primavera/Otoño,1.113,5994542,0.69,31.9,11.81,70795,48356,35.8,67.9,67.5,Medio,Refuerzo preventivo en franjas punta
+2025,10,Josep Tarradellas Barcelona-El Prat,BCN,4723692,30633,13547074,154.2,Primavera/Otoño,1.095,5172442,0.701,21.5,11.55,59741,43241,35.6,60.8,61.9,Medio,Refuerzo preventivo en franjas punta
+2025,10,Palma de Mallorca,PMI,2568313,16930,729950,151.7,Primavera/Otoño,1.139,2925308,0.773,23.3,11.38,33290,23214,34.7,58.9,66.0,Medio,Refuerzo preventivo en franjas punta
+2025,10,Málaga-Costa del Sol,AGP,1889340,12087,178173,156.3,Primavera/Otoño,1.111,2099056,0.806,40.3,14.13,29659,21316,37.6,71.5,75.6,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,10,Alicante-Elche Miguel Hernández,ALC,1392267,9105,101601,152.9,Primavera/Otoño,1.126,1567692,0.824,20.9,13.21,20709,16014,37.3,74.2,75.2,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,10,Gran Canaria,LPA,1377710,9196,1545068,149.8,Primavera/Otoño,1.086,1496193,0.587,12.4,11.26,16847,13078,34.1,75.3,66.5,Medio,Refuerzo preventivo en franjas punta
+2025,10,Tenerife Sur,TFS,1201275,7785,845915,154.3,Primavera/Otoño,1.134,1362245,0.849,5.8,11.88,16183,11560,37.6,71.5,70.9,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,10,Valencia,VLC,870553,5780,1254665,150.6,Primavera/Otoño,1.039,904504,0.634,24.9,11.12,10058,7813,35.1,66.2,64.2,Medio,Refuerzo preventivo en franjas punta
+2025,10,Ibiza,IBZ,657022,4319,99418,152.1,Primavera/Otoño,1.142,750319,0.775,37.3,12.73,9551,7217,34.6,57.8,66.3,Medio,Refuerzo preventivo en franjas punta
+2025,10,Sevilla,SVQ,810600,5229,472948,155.0,Primavera/Otoño,1.04,843024,0.454,46.9,12.79,10782,8076,38.3,85.2,73.8,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,11,Adolfo Suárez Madrid-Barajas,MAD,4078702,27173,45576472,150.1,Primavera/Otoño,1.058,4315266,0.68,42.0,11.05,47683,34774,33.4,49.3,62.0,Medio,Refuerzo preventivo en franjas punta
+2025,11,Josep Tarradellas Barcelona-El Prat,BCN,3660700,24818,11559000,147.5,Primavera/Otoño,1.128,4129269,0.703,30.3,11.54,47651,36841,34.9,53.0,62.9,Medio,Refuerzo preventivo en franjas punta
+2025,11,Palma de Mallorca,PMI,1065066,6719,754917,158.5,Primavera/Otoño,1.087,1157726,0.79,44.8,9.8,11345,8369,31.1,27.0,50.2,Medio,Refuerzo preventivo en franjas punta
+2025,11,Málaga-Costa del Sol,AGP,1143849,7718,175929,148.2,Primavera/Otoño,1.148,1313138,0.796,21.0,10.79,14168,9780,31.5,44.5,58.0,Medio,Refuerzo preventivo en franjas punta
+2025,11,Alicante-Elche Miguel Hernández,ALC,754711,4743,102438,159.1,Primavera/Otoño,1.135,856596,0.869,49.1,11.42,9782,6701,32.6,37.0,63.1,Medio,Refuerzo preventivo en franjas punta
+2025,11,Gran Canaria,LPA,1470387,9908,1477426,148.4,Primavera/Otoño,1.047,1539495,0.545,8.6,12.52,19274,14026,36.3,85.9,70.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,11,Tenerife Sur,TFS,1323253,8827,725571,149.9,Primavera/Otoño,1.14,1508508,0.835,9.8,12.7,19158,13757,39.7,82.8,76.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,11,Valencia,VLC,693820,4567,1110135,151.9,Primavera/Otoño,1.06,735449,0.686,48.0,12.03,8847,6044,35.3,53.9,65.9,Medio,Refuerzo preventivo en franjas punta
+2025,11,Ibiza,IBZ,253268,1636,105374,154.8,Primavera/Otoño,1.135,287459,0.764,22.1,8.3,2385,1767,29.2,19.9,43.5,Medio,Refuerzo preventivo en franjas punta
+2025,11,Sevilla,SVQ,599459,3988,486378,150.3,Primavera/Otoño,1.036,621039,0.454,44.4,11.09,6887,4859,33.2,61.1,61.7,Medio,Refuerzo preventivo en franjas punta
+2025,12,Adolfo Suárez Madrid-Barajas,MAD,4480436,29849,58283079,150.1,Invierno,1.064,4767183,0.634,46.4,11.95,56967,38976,33.9,50.3,62.0,Medio,Refuerzo preventivo en franjas punta
+2025,12,Josep Tarradellas Barcelona-El Prat,BCN,4104734,27659,14478971,148.4,Invierno,1.114,4572673,0.7,73.5,13.69,62599,48415,38.8,54.0,75.5,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,12,Palma de Mallorca,PMI,758723,5196,989131,146.0,Invierno,1.145,868737,0.802,55.0,10.89,9460,6571,31.7,19.4,54.5,Medio,Refuerzo preventivo en franjas punta
+2025,12,Málaga-Costa del Sol,AGP,1034932,7064,229705,146.5,Invierno,1.115,1153949,0.815,69.5,12.38,14285,10154,35.7,38.7,66.1,Medio,Refuerzo preventivo en franjas punta
+2025,12,Alicante-Elche Miguel Hernández,ALC,673663,4674,106080,144.1,Invierno,1.191,802332,0.869,53.8,11.54,9258,6916,35.1,36.0,65.2,Medio,Refuerzo preventivo en franjas punta
+2025,12,Gran Canaria,LPA,1534958,10118,1682849,151.7,Invierno,1.138,1746782,0.589,11.0,11.86,20716,16031,36.8,88.2,71.7,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,12,Tenerife Sur,TFS,1310811,9065,950349,144.6,Invierno,1.242,1628027,0.855,6.7,13.64,22206,15286,38.1,81.2,74.0,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,12,Valencia,VLC,716865,4782,1441339,149.9,Invierno,1.053,754858,0.64,40.8,12.47,9413,6528,34.2,57.1,69.1,Alto,"Abrir cintas adicionales, reforzar handling y activar protocolo de comunicación al pasajero"
+2025,12,Ibiza,IBZ,195235,1334,107121,146.3,Invierno,1.112,217101,0.732,53.8,9.57,2077,1414,29.4,11.3,45.8,Medio,Refuerzo preventivo en franjas punta
+2025,12,Sevilla,SVQ,563996,3790,576457,148.8,Invierno,1.024,577531,0.488,49.6,11.11,6416,4943,34.3,58.5,63.3,Medio,Refuerzo preventivo en franjas punta
